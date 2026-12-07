@@ -10,21 +10,28 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<div class="glow"></div>
-<header>
-  <a class="brand" href="../"><img src="../icon.png" alt="">WRK</a>
-  <nav>
-    <a href="../support/">Support</a>
-    <a href="./" aria-current="page">Privacy</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../"><img src="../icon.png" alt=""><span>WRK</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../support/">Support</a>
+      <a href="./" aria-current="page">Privacy</a>
+    </nav>
+  </div>
 </header>
 
-<main class="policy">
+<main class="container">
+<div class="page-hero">
+<p class="eyebrow">Legal</p>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: 6 December 2026</p>
+<p class="pill-outline">Last updated: 6 December 2026</p>
+<p class="lede">This policy explains what personal data WRK: Focus &amp; Productivity (&ldquo;WRK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, why, who we share it with, how long we keep it, and the rights you have. It applies to the WRK iPhone app and this website.</p>
+</div>
 
-<p>This policy explains what personal data WRK: Focus &amp; Productivity (&ldquo;WRK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, why, who we share it with, how long we keep it, and the rights you have. It applies to the WRK iPhone app and this website.</p>
-
+<div class="policy-layout">
+<aside>
+<details class="toc-box" id="toc-box">
+<summary>On this page <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <nav class="toc" aria-label="Contents">
   <h2>Contents</h2>
   <ol>
@@ -46,7 +53,10 @@
     <li><a href="#changes">Changes to this policy</a></li>
   </ol>
 </nav>
+</details>
+</aside>
 
+<article class="policy">
 <section id="who-we-are">
 <h2>1. Who we are</h2>
 <p>WRK: Focus &amp; Productivity is made and run by an independent developer, Khaled Emam, based in Reading, United Kingdom. WRK is not a registered company. As the person who decides how your data is used, the developer is the &ldquo;controller&rdquo; of your personal data under UK GDPR. &ldquo;We&rdquo; and &ldquo;us&rdquo; in this policy mean the developer.</p>
@@ -100,8 +110,8 @@
 <p>Your stats and insights are calculated automatically from your own data. We do not make automated decisions about you that have legal or similarly significant effects.</p>
 </section>
 
-<section id="distraction-tracking">
-<h2>4. Distraction tracking</h2>
+<section id="distraction-tracking" class="callout">
+<h2><svg class="callout-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.25" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.75" r="1.2" fill="currentColor"/></svg>4. Distraction tracking</h2>
 <p><strong>What is tracked.</strong> Only while a focus session is running, WRK notes when it leaves the screen and works out whether you locked your phone (not a distraction) or went somewhere else (a distraction). When you come back, it records how long you were away. If you pick the app that distracted you, it records that app&rsquo;s name.</p>
 <p><strong>What is not tracked.</strong> WRK cannot see which other apps you open, what you do in them, or how long you use them. The app names it records are ones you pick from a list or type in yourself. Nothing is tracked outside a running session.</p>
 <p><strong>Where it goes.</strong> Lock detection happens on your device. The results are saved to your account on our server with the session: the number of distractions, time away, and the app names you picked. This lets your stats appear on any device you sign in on.</p>
@@ -167,12 +177,12 @@
 <section id="delete-account">
 <h2>10. Deleting your account</h2>
 <p>In the app:</p>
-<ol>
+<ol class="steps">
   <li>Open the <strong>Profile</strong> tab.</li>
   <li>Scroll to the bottom and tap <strong>Delete account</strong>.</li>
   <li>If you signed up with email, enter your password.</li>
   <li>Type <strong>DELETE</strong> to confirm.</li>
-  <li>Tap <strong>Permanently Delete Account</strong>.</li>
+  <li class="step-danger">Tap <strong>Permanently Delete Account</strong>.</li>
 </ol>
 <p>This cannot be undone. If you cannot use the app, email <a href="mailto:wrkappteam@gmail.com">wrkappteam@gmail.com</a> from the address on your account and we will delete it within 30 days.</p>
 </section>
@@ -207,8 +217,8 @@
 <p>No system is perfectly secure. If a breach puts your data at risk, we will tell you and the ICO as the law requires.</p>
 </section>
 
-<section id="no-selling">
-<h2>13. No selling, advertising or tracking</h2>
+<section id="no-selling" class="callout">
+<h2><svg class="callout-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.25" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.75" r="1.2" fill="currentColor"/></svg>13. No selling, advertising or tracking</h2>
 <p>We do not sell your personal data. WRK shows no ads. We do not track you across other companies&rsquo; apps or websites, and we do not share your data with data brokers or advertisers.</p>
 </section>
 
@@ -226,11 +236,49 @@
 <h2>16. Changes to this policy</h2>
 <p>When we update this policy, we change the &ldquo;Last updated&rdquo; date at the top. If a change is significant, such as a new type of data or a new provider, we will tell you in the app before it takes effect.</p>
 </section>
+</article>
+</div>
 </main>
 
-<footer>
-  <span>&copy; 2026 WRK</span>
-  <span><a href="../support/">Support</a> &middot; <a href="./">Privacy Policy</a></span>
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 WRK</span>
+    <nav aria-label="Footer"><a href="../support/">Support</a> <span aria-hidden="true">&middot;</span> <a href="./">Privacy Policy</a></nav>
+  </div>
 </footer>
+
+<script>
+  // Desktop: the Contents list is an always-open sidebar. Phone: a collapsible box, closed by default.
+  (function () {
+    var box = document.getElementById('toc-box');
+    var desktop = window.matchMedia('(min-width: 900px)');
+    function sync() { box.open = desktop.matches; }
+    sync();
+    desktop.addEventListener('change', sync);
+    box.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { if (!desktop.matches) box.open = false; });
+    });
+
+    // Highlight the Contents link for the section currently in view.
+    if (!('IntersectionObserver' in window)) return;
+    var links = {};
+    box.querySelectorAll('a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var visible = {};
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      var current = null;
+      document.querySelectorAll('.policy section[id]').forEach(function (sec) {
+        if (!current && visible[sec.id]) current = sec.id;
+      });
+      if (!current) return;
+      Object.keys(links).forEach(function (id) {
+        var on = id === current;
+        links[id].classList.toggle('is-active', on);
+        if (on) links[id].setAttribute('aria-current', 'location'); else links[id].removeAttribute('aria-current');
+      });
+    }, { rootMargin: '-15% 0px -60% 0px' });
+    document.querySelectorAll('.policy section[id]').forEach(function (sec) { observer.observe(sec); });
+  })();
+</script>
 </body>
 </html>
