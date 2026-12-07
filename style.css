@@ -148,10 +148,3 @@ table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520p
 th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
 th { color: var(--white); background: var(--card); font-weight: 600; }
 tr:last-child td { border-bottom: 0; }
-
-mark.todo {
-  background: rgba(250, 204, 21, 0.18);
-  color: #fde68a;
-  border-radius: 4px;
-  padding: 0 4px;
-}
