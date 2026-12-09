@@ -21,7 +21,7 @@
 
 <main class="policy">
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: 6 December 2026</p>
+<p class="date">Last updated: 9 December 2026</p>
 
 <p>This policy explains what personal data WRK: Focus &amp; Productivity (&ldquo;WRK&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, why, who we share it with, how long we keep it, and the rights you have. It applies to the WRK iPhone app and this website.</p>
 
@@ -59,9 +59,9 @@
 <h3>Data you give us</h3>
 <ul>
   <li><strong>Account details:</strong> your name, email address and password. Your password is never stored in readable form. Our authentication provider stores only a one-way hash of it.</li>
-  <li><strong>Profile and preferences:</strong> your job role, main goal, daily focus target, task categories, the apps you list as distracting, and whether reminders are on.</li>
-  <li><strong>Tasks:</strong> the tasks you create, with their category, scheduled date and time, and completion status.</li>
-  <li><strong>Focus sessions:</strong> each session&rsquo;s technique, start and end time, duration, the task and category it belongs to, any notes you add, and its distraction data (see <a href="#distraction-tracking">section 4</a>).</li>
+  <li><strong>Profile and preferences:</strong> your job role, main goal, daily focus target, task categories, the apps you add as distracting by name, and whether reminders are on. Apps you choose through Apple&rsquo;s Screen Time picker are handled differently (see <a href="#distraction-tracking">section 4</a>).</li>
+  <li><strong>Tasks:</strong> the tasks you create, with their title, description, category, priority, scheduled date, due date and time, completion status, and how much focus time you have spent on each.</li>
+  <li><strong>Focus sessions:</strong> each session&rsquo;s title, technique, start and end time, duration, the task and category it belongs to, any notes you add, and its distraction data (see <a href="#distraction-tracking">section 4</a>).</li>
   <li><strong>Feedback:</strong> the message you write, and any screenshots or photos you choose to attach (see <a href="#feedback">section 5</a>).</li>
 </ul>
 
@@ -72,6 +72,16 @@
   <li><strong>IP address and request records:</strong> your IP address is used briefly, in memory, to limit repeated sign-in attempts. Our hosting and authentication providers also keep standard server and sign-in logs that include IP addresses and timestamps.</li>
 </ul>
 <p>We do not collect device identifiers, advertising identifiers, contacts or location. We do not use analytics or crash-reporting tools, and the app does not register for push notifications. Reminders are scheduled on your device.</p>
+
+<h3>Data that stays on your device</h3>
+<p>Some data never leaves your iPhone:</p>
+<ul>
+  <li><strong>Your Screen Time selection:</strong> the full list of apps, categories and websites you choose in Apple&rsquo;s Screen Time picker (see <a href="#distraction-tracking">section 4</a>).</li>
+  <li><strong>Reminder settings and scheduled reminders.</strong></li>
+  <li><strong>Live Activities and widgets:</strong> a running session&rsquo;s timer, technique and category, shown on your Lock Screen and in the Dynamic Island.</li>
+  <li><strong>Sessions waiting to sync:</strong> if you finish a session while offline, it is kept on your device until it can be sent to your account.</li>
+  <li><strong>Cached copies</strong> of your stats and tasks, so the app opens quickly and works offline. These are removed when you log out or delete your account.</li>
+</ul>
 
 <h3>Data from Apple and Google</h3>
 <p>If you choose <strong>Sign in with Apple</strong>, Apple gives us your name and email address. If you choose to hide your email, we receive an Apple private relay address instead. Apple also gives us a sign-in token, which we store encrypted and use only to disconnect WRK from your Apple ID when you delete your account. If you choose <strong>Sign in with Google</strong>, Google gives us your name and email address. We do not receive your Apple or Google password.</p>
@@ -102,9 +112,10 @@
 
 <section id="distraction-tracking">
 <h2>4. Distraction tracking</h2>
-<p><strong>What is tracked.</strong> Only while a focus session is running, WRK notes when it leaves the screen and works out whether you locked your phone (not a distraction) or went somewhere else (a distraction). When you come back, it records how long you were away. If you pick the app that distracted you, it records that app&rsquo;s name.</p>
-<p><strong>What is not tracked.</strong> WRK cannot see which other apps you open, what you do in them, or how long you use them. The app names it records are ones you pick from a list or type in yourself. Nothing is tracked outside a running session.</p>
-<p><strong>Where it goes.</strong> Lock detection happens on your device. The results are saved to your account on our server with the session: the number of distractions, time away, and the app names you picked. This lets your stats appear on any device you sign in on.</p>
+<p><strong>What is tracked.</strong> Only while a focus session is running, WRK notes when it leaves the screen and works out whether you locked your phone (not a distraction) or went somewhere else (a distraction). When you come back, it records how long you were away. If you then pick the app that distracted you, it records that choice and how long you were away for it.</p>
+<p><strong>What is not tracked.</strong> WRK cannot see which other apps you open, what you do in them, or how long you use them. It only records the app you tell it about. Nothing is tracked outside a running session.</p>
+<p><strong>Apple Screen Time.</strong> If you allow it, WRK uses Apple&rsquo;s Screen Time framework (Family Controls) so you can choose your distracting apps from Apple&rsquo;s own picker instead of typing their names. Apple does not tell WRK which apps you chose. It gives WRK only anonymous tokens, which iOS can turn back into an app&rsquo;s name and icon on your device but which mean nothing anywhere else. Your full selection stays on your device. When you tag a distraction with one of these apps, that app&rsquo;s token is saved with the session, so neither we nor our providers can tell which app it was. WRK does not use Screen Time to monitor your app usage, read your Screen Time reports, or block apps. You can withdraw access at any time in your iPhone&rsquo;s Settings &rarr; Screen Time &rarr; Apps with Screen Time Access.</p>
+<p><strong>Where it goes.</strong> Lock detection happens on your device. The results are saved to your account on our server with the session: the number of distractions, time away, and the apps you picked (as names you typed, or as Screen Time tokens). This lets your stats appear on any device you sign in on.</p>
 <p><strong>What it is used for.</strong> Only to show you your own focus stats, such as distraction counts, time lost and your most distracting apps. It is not used for advertising, profiling or anything else.</p>
 <p><strong>How to stop it.</strong> Tracking happens only during sessions you start, so it stops when you pause or end the session. Distraction tracking is part of how focus sessions work, so there is no separate switch for it. To remove what was recorded, delete the session in the app, or delete your account.</p>
 </section>
@@ -113,7 +124,7 @@
 <h2>5. Feedback and photos</h2>
 <p>When you send feedback from Profile &rarr; Feedback, we receive your message, any screenshots or photos you attach, and your name, email address and user ID, so we can understand the problem and reply to you.</p>
 <p>WRK only accesses the photos you choose in the photo picker. It never browses your photo library. Attached photos are stored in private storage that only we can access, and they are also delivered to our support inbox by email.</p>
-<p>We keep feedback and its photos for 12 months after the issue it raised is resolved, then delete them, including the copies in our support inbox. You can ask us to delete your feedback sooner at any time by emailing <a href="mailto:wrkappteam@gmail.com">wrkappteam@gmail.com</a>.</p>
+<p>We keep feedback and its photos for 12 months after the issue it raised is resolved, then delete them, including the copies in our support inbox. If you delete your account, the feedback and photos stored in our systems are deleted with it straight away. The email copies already delivered to our support inbox follow the 12-month rule unless you ask us to delete them sooner. You can ask us to delete your feedback at any time by emailing <a href="mailto:wrkappteam@gmail.com">wrkappteam@gmail.com</a>.</p>
 </section>
 
 <section id="payments">
@@ -132,7 +143,7 @@
     <tr><td>Render</td><td>Hosts the WRK server</td><td>All data passing between the app and the database, server logs (including IP addresses)</td><td>Frankfurt, Germany (EU)</td></tr>
     <tr><td>Resend</td><td>Delivers feedback to our inbox by email</td><td>Feedback text and photos, your name, email address and user ID</td><td>United States</td></tr>
     <tr><td>Google (Gmail)</td><td>Our support inbox, where feedback emails arrive</td><td>Feedback text and photos, your name, email address and user ID</td><td>United States and others</td></tr>
-    <tr><td>Apple</td><td>Sign in with Apple (if you use it), App Store distribution, Live Activities on your device</td><td>Data needed for sign-in; Apple&rsquo;s own <a href="https://www.apple.com/legal/privacy/">privacy policy</a> applies</td><td>United States and others</td></tr>
+    <tr><td>Apple</td><td>Sign in with Apple (if you use it), App Store distribution, and Screen Time and Live Activities on your device</td><td>Data needed for sign-in; Apple&rsquo;s own <a href="https://www.apple.com/legal/privacy/">privacy policy</a> applies</td><td>United States and others</td></tr>
     <tr><td>Google</td><td>Sign in with Google (if you use it)</td><td>Data needed for sign-in; Google&rsquo;s own <a href="https://policies.google.com/privacy">privacy policy</a> applies</td><td>United States and others</td></tr>
     <tr><td>GitHub</td><td>Hosts this website</td><td>Standard web server logs (including IP addresses) when you visit</td><td>United States</td></tr>
   </tbody>
@@ -162,14 +173,15 @@
   <thead><tr><th>Data</th><th>How long</th></tr></thead>
   <tbody>
     <tr><td>Account, profile, tasks and focus sessions (including distraction data)</td><td>Until you delete them, or delete your account</td></tr>
-    <tr><td>Feedback and photos</td><td>12 months after the issue is resolved, or sooner if you ask</td></tr>
+    <tr><td>Feedback and photos</td><td>12 months after the issue is resolved, or sooner if you ask. Deleted from our systems straight away if you delete your account</td></tr>
     <tr><td>Server and sign-in logs (including IP addresses)</td><td>Up to 7 days</td></tr>
     <tr><td>Database backups</td><td>We do not keep backups of the database</td></tr>
-    <tr><td>Data cached on your device</td><td>Until you log out or delete the app</td></tr>
+    <tr><td>Data cached on your device</td><td>Until you log out, delete your account or delete the app</td></tr>
+    <tr><td>Your Screen Time selection (on your device only)</td><td>Until you change it, withdraw Screen Time access, or delete the app</td></tr>
   </tbody>
 </table>
 </div>
-<p>When you delete your account, we delete your account and all data linked to it from our systems straight away. We keep no database backups, so no copies are left behind. The only exception is feedback you sent us, which is kept for the period above unless you ask us to delete it sooner.</p>
+<p>When you delete your account, we delete your account and all data linked to it from our systems straight away, including your tasks, sessions, distraction data, settings and any feedback and photos you sent. If you used Sign in with Apple, we also tell Apple to disconnect WRK from your Apple ID. We keep no database backups, so no copies are left behind. The only exception is the email copies of feedback already delivered to our support inbox, which are kept for the period above unless you ask us to delete them sooner.</p>
 </section>
 
 <section id="delete-account">
@@ -209,6 +221,7 @@
   <li>Your sign-in session is stored in your iPhone&rsquo;s secure Keychain.</li>
   <li>Every request to your data must come from your signed-in account, and the database only returns rows that belong to you.</li>
   <li>Feedback photos are kept in private storage, not on public links.</li>
+  <li>Apps you choose through Screen Time are stored only as Apple&rsquo;s anonymous tokens, which only your device can read.</li>
   <li>Sign-in and password-reset attempts are rate-limited to prevent guessing.</li>
   <li>Changing or resetting your password signs out your other devices.</li>
 </ul>
